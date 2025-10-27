@@ -1,0 +1,20 @@
+[
+  {
+    "type": "message",
+    "to": "Bob",
+    "ciphertext_b64": "fmUarzyzRkxzpYMStXB+x3GQoPU5DgosIn5PFAGRyzI=",
+    "plaintext": "hello"
+  },
+  {
+    "type": "message",
+    "to": "Bob",
+    "ciphertext_b64": "AOBphQ1+uwGVKjMULneNY4u3Me1IJO3X/YV6PnDQhDE=",
+    "plaintext": "how are you"
+  },
+  {
+    "type": "message",
+    "to": "Bob",
+    "ciphertext_b64": "P0/UkDFmE5XH4WoTnOCASBvi+QP+RirfMr1tKCuvaAM=",
+    "plaintext": "good"
+  }
+]
